@@ -1,0 +1,45 @@
+/*navbar link setting*/
+
+.main_header {
+  padding: 2.4rem;
+  justify-content: space-between;
+  background-color: #fff;
+}
+
+.main_header h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+  /* padding: 5px; */
+  margin: 5px;
+  color: #593000;
+}
+
+.main_header h1 span {
+  color: #fb8500;
+}
+
+.header-links {
+  gap: 1.8rem;
+  text-transform: uppercase;
+}
+
+.header-links a:last-child {
+  margin: 0;
+}
+
+/* navbar collaspe icon */
+nav #icon {
+  color: #593000;
+  font-size: 3rem;
+  line-height: 8;
+  float: right;
+  margin-right: 3rem;
+  cursor: pointer;
+  display: none;
+}
+
+.header-links .icon {
+  display: none;
+}
+/* *** */

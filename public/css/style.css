@@ -1,0 +1,244 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* SECTION--MAIN[1] */
+
+.main--section {
+  background-color: #ffe5c7;
+  align-items: center;
+  justify-items: center;
+  padding: 0 2.4rem;
+}
+
+.main--img {
+  align-self: baseline;
+  justify-self: end;
+}
+
+.main-img img {
+  width: 100%;
+}
+
+.main-heading {
+  /* margin-bottom: 24px; */
+  /*44 / 52 / 62*/
+  font-size: 5.2rem;
+  line-height: 1.1;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  /* text-shadow: 0 5px rgba(0, 0, 0, 0.2); */
+  color: #593000;
+  font-weight: 800;
+}
+
+.main--text {
+  gap: 2.4rem;
+  align-items: start;
+}
+
+.main-brief {
+  /* 16 / 18 / 20 / 24 / 30 */
+  font-size: 1.8rem;
+  line-height: 1.7;
+  color: #7d4300;
+}
+
+.big--btn--primary {
+  background-color: #fb8500;
+  color: #fff;
+  border: 2px solid #fb8500;
+}
+
+.btn-gap {
+  gap: 2rem;
+}
+
+/*SECTION[2]-LOYAL*/
+
+.total-num {
+  background-color: #459ade;
+  padding: 6rem;
+  gap: 2.4rem;
+  color: #fff;
+}
+
+.total-num p {
+  font-size: 2.4rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+  text-transform: capitalize;
+  align-self: center;
+}
+
+.total-icon:nth-child(1) {
+  justify-self: end;
+}
+
+.total-icon:nth-child(2) {
+  justify-self: start;
+}
+
+.icon-loyal {
+  width: 10rem;
+  fill: #fff;
+  display: inline-block;
+}
+
+/* Section [3] */
+
+/* have used bootstrap the css for this section is infile. */
+
+/* secction [4] */
+
+/* steps  */
+
+.steps-container {
+  row-gap: 3.2rem;
+  background-color: #459ade;
+  color: #fff;
+  padding: 6.4rem 8rem;
+  margin: 0;
+}
+
+.steps-heading p {
+  font-size: 3.4rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.step-heading-primary {
+  display: inline-block;
+  background-color: #fff;
+  color: #459ade;
+  padding: 1.5rem 2rem;
+  font-weight: bold;
+  font-size: 2.4rem;
+}
+
+.step-heading-secondary {
+  text-transform: uppercase;
+  font-size: 2rem;
+  margin: 0;
+}
+
+.step-brif {
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.steps-cards {
+  column-gap: 2rem;
+}
+
+.steps {
+  align-items: center;
+  justify-items: center;
+  gap: 0;
+}
+
+/* testimonials */
+
+.testimonials {
+  margin: 8rem 0;
+}
+
+.testimonials-center {
+  justify-content: center;
+}
+
+.testimonials-heading p {
+  font-size: 3.6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #7d4300;
+}
+
+.quote {
+  font-size: 8rem;
+  padding: 2rem 0;
+}
+
+.comments {
+  text-align: center;
+  font-size: 1.8rem;
+}
+
+.comment-author {
+  font-size: 1.4rem;
+  margin-top: 2rem;
+  color: #fb8500;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.horizontal-rule {
+  border-top: 5px solid;
+  max-width: 50rem;
+  margin: 0 auto;
+  margin-bottom: 8rem;
+  border-radius: 20px;
+}
+
+.hire-section {
+  gap: 6.4rem;
+  justify-content: center;
+}
+
+.hire-p {
+  font-size: 2.4rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #7d4300;
+}
+
+/* [services] */
+
+.section-services {
+  padding: 2.4rem;
+  margin-bottom: 2.4rem;
+}
+
+.services img {
+  width: 100%;
+  border-radius: 10px 10px 0 0;
+}
+
+.services-heading {
+  font-size: 4.4rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #7d4300;
+  text-align: center;
+  margin-bottom: 2.4rem;
+}
+
+.service-name {
+  text-align: left;
+  gap: 1rem;
+  margin-top: 2.4rem;
+}
+
+.service-name span {
+  font-size: 2rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #fb8500;
+}
+
+.service-name a {
+  text-align: center;
+}
+
+.service-btn {
+  margin: 0;
+  padding: 0.8rem 2.4rem;
+  width: 100%;
+  align-items: center;
+}
+
+/* ****************** */
+/* Footer */

@@ -1,0 +1,9 @@
+@media (max-width: 76em) {
+  .login-main {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .login-img {
+    display: none;
+  }
+}

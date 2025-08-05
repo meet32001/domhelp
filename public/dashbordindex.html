@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>dashbord</title>
+
+    <!--matiriyal icon-->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Sharp:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+
+    <!--css style-->
+    <link rel="stylesheet" href="../../public/css/general.css" />
+    <link rel="stylesheet" href="../../public/css/dashbord.css" />
+
+    <!-- GOOGLE FONTS -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <aside>
+        <div class="top">
+          <div class="logo">
+            <h1>DOMESTIC <span>HELP</span></h1>
+          </div>
+
+          <div class="close" id="close-btn">
+            <span class="material-symbols-sharp">close</span>
+          </div>
+        </div>
+        <div class="sidebar">
+          <a href="#" class="active">
+            <span class="material-symbols-sharp">dashboard</span>
+            <h3>dashboard</h3>
+          </a>
+
+          <a href="../../app/admin/worker.php">
+            <span class="material-symbols-sharp">inventory_2</span>
+            <h3>worker</h3>
+          </a>
+
+          <a href="../../app/admin/manage-worker.php">
+            <span class="material-symbols-sharp">manage_accounts</span>
+            <h3>manage worker</h3>
+          </a>
+
+          <a href="../../app/admin/manage_user.php">
+            <span class="material-symbols-sharp">manage_accounts</span>
+            <h3>manage users</h3>
+          </a>
+
+          <!-- <a href="add_product.html">
+            <span class="material-symbols-sharp">add</span>
+            <h3>add worker</h3>
+          </a> -->
+
+          <a href="../../app/admin/profile.php">
+            <span class="material-symbols-sharp">person</span>
+            <h3>profile</h3>
+          </a>
+
+          <a href="../../app/auth/logout.php">
+            <span class="material-symbols-sharp">Logout</span>
+            <h3>Logout</h3>
+          </a>
+        </div>
+      </aside>
+
+      <main>
+        <h1 class="h1-admin">dashboard</h1>
+        <section class="grid grid--4--cols">
+          <div class="info-block">
+            <h2>todays subscription</h2>
+            <p>$7777</p>
+          </div>
+          <div class="info-block">
+            <h2>unsubcribe</h2>
+            <p>77</p>
+          </div>
+          <div class="info-block">
+            <h2>todays </h2>
+            <p>$7777</p>
+          </div>
+          <div class="info-block">
+            <h2>todays subscription</h2>
+            <p>$7777</p>
+          </div>  
+        </section>
+      </main>
+    </div>
+
+    <script>
+      const menu = document.querySelector("#mobile-menu");
+      const menuLinks = document.querySelector(".navbar__menu");
+      const navLogo = document.querySelector("#navbar__logo");
+
+      //display mobile menu
+      const mobileMenu = () => {
+        menu.classList.toggle("is-active");
+        menuLinks.classList.toggle("active");
+      };
+
+      menu.addEventListener("click", mobileMenu);
+
+      //  Close mobile Menu when clicking on a menu item
+      const hideMobileMenu = () => {
+        const menuBars = document.querySelector(".is-active");
+        if (window.innerWidth <= 768 && menuBars) {
+          menu.classList.toggle("is-active");
+          menuLinks.classList.remove("active");
+        }
+      };
+
+      menuLinks.addEventListener("click", hideMobileMenu);
+      navLogo.addEventListener("click", hideMobileMenu);
+    </script>
+  </body>
+</html>

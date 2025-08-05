@@ -1,0 +1,4 @@
+app/utils/connection.php
+*.log
+*.env
+.DS_Store

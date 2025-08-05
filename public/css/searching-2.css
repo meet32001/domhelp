@@ -1,0 +1,54 @@
+.container {
+  padding: 1.8rem 2.4rem;
+  width: 120rem;
+  margin: 0 auto;
+}
+
+.filter-area {
+  margin-top: 5.5rem;
+  padding: 1.8rem 2.4rem;
+}
+
+.filter-area-grid {
+  align-items: center;
+  justify-items: center;
+  gap: 0.8rem;
+}
+
+.fig-img {
+  width: 9.6rem;
+  height: 9.6rem;
+  border-radius: 50%;
+}
+
+.profile {
+  gap: 1.8rem;
+}
+
+figure div {
+  font-size: 1.8rem;
+  align-items: center;
+}
+
+label {
+  display: inline-block;
+}
+
+.worker-info {
+  gap: 0;
+  row-gap: 0.8rem;
+}
+
+.fig-container {
+  gap: 1.8rem;
+  align-items: start;
+  border: 1px solid #7d4300;
+  padding: 0.8rem 2rem;
+  margin: 0;
+}
+
+.hire-btn {
+  width: 100%;
+  text-align: center;
+  padding: 0.8rem 2.4rem;
+}

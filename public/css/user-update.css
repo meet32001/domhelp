@@ -1,0 +1,79 @@
+.label-reg {
+  font-size: 1.8rem;
+  color: #7d4300;
+  margin-bottom: 1.4rem;
+}
+
+.label-reg span {
+  color: #fb8500;
+}
+
+.main-label-reg {
+  margin-bottom: 3.4rem;
+}
+
+.h1-reg {
+  font-size: 5.2rem;
+  line-height: 1.1;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  /* text-shadow: 0 5px rgba(0, 0, 0, 0.2); */
+  color: #593000;
+  font-weight: 800;
+  margin-bottom: 2.4rem;
+}
+
+.grid-full-col {
+  grid-column: 1/-1;
+}
+
+.main-reg {
+  width: 120rem;
+  margin: 0 auto;
+}
+
+.reg-img {
+  height: 100vh;
+}
+
+.reg-img img {
+  width: 100%;
+  height: 100%;
+  padding: 0 2.4rem;
+}
+
+.grid {
+  gap: 0;
+}
+
+.reg-info {
+  padding: 0 3.2rem;
+}
+
+label,
+input {
+  display: block;
+}
+
+.text-input {
+  font-size: 1.6rem;
+  border: none;
+  border-bottom: 1px solid #fb8500;
+  margin-bottom: 1.4rem;
+}
+
+.text-input:focus {
+  outline: none;
+}
+
+textarea {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #fb8500;
+}
+
+.reg-btn {
+  margin: 2.4rem 0;
+  width: 100%;
+  text-align: center;
+}

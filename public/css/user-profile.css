@@ -1,0 +1,67 @@
+main {
+  height: 100vh;
+  color: #8b6e4d;
+  background-color: #fef1e2;
+}
+
+.h1-heading {
+  font-size: 5.2rem;
+  line-height: 1.1;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  color: #593000;
+  font-weight: 800;
+  margin-bottom: 2.4rem;
+}
+
+.user-details {
+  padding: 1.8rem 2.4rem;
+}
+
+.grid {
+  gap: 7.4rem;
+}
+
+.grid--2--cols {
+  grid-template-columns: 34.4rem 1fr;
+}
+
+.flex {
+  align-items: start;
+  gap: 2.4rem;
+}
+
+.div-user-img img {
+  max-width: 100%;
+  padding: 1.8rem 2.4rem;
+}
+
+.details-name {
+  font-weight: 500;
+}
+
+.details-right {
+  display: inline-block;
+}
+
+.div-details {
+  padding: 0 2.4rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  row-gap: 2.4rem;
+}
+
+.left {
+  grid-column: 1/2;
+}
+
+.details-font {
+  font-size: 1.8rem;
+  /* color: #7d4300; */
+  /* margin-bottom: 2.4rem; */
+}
+
+.header-history {
+  margin: 1.8rem 2.4rem;
+  padding: 0 2.4rem;
+}
